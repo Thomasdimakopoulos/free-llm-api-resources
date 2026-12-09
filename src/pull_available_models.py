@@ -13,8 +13,6 @@ import time
 import re
 
 from data import (
-import utils.transport
-import utils.session
     MODEL_TO_NAME_MAPPING,
     HYPERBOLIC_IGNORED_MODELS,
     LAMBDA_IGNORED_MODELS,
